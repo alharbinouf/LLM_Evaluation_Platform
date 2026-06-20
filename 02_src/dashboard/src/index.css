@@ -1,0 +1,102 @@
+/* ── Design Tokens — professional light theme ── */
+:root {
+  /* Brand */
+  --teal:        #0891b2;
+  --teal-dim:    #0e7490;
+  --teal-muted:  #155e75;
+  --blue:        #2563eb;
+  --blue-dim:    #1d4ed8;
+  --green:       #16a34a;
+  --amber:       #d97706;
+  --red:         #dc2626;
+
+  --grad-brand:  linear-gradient(135deg, #0891b2 0%, #2563eb 100%);
+  --grad-soft:   linear-gradient(135deg, rgba(8,145,178,.06) 0%, rgba(37,99,235,.06) 100%);
+  --grad-card:   linear-gradient(160deg, #f8fafc 0%, #f1f5f9 100%);
+
+  /* Backgrounds */
+  --bg:          #f1f5f9;
+  --bg-surface:  #ffffff;
+  --bg-card:     #f8fafc;
+  --bg-hover:    #e2e8f0;
+  --bg-input:    #f8fafc;
+
+  /* Borders */
+  --border:      rgba(148,163,184,.20);
+  --border-mid:  rgba(37,99,235,.18);
+  --border-bright: rgba(8,145,178,.35);
+
+  /* Text */
+  --text-primary:   #0f172a;
+  --text-secondary: #475569;
+  --text-muted:     #94a3b8;
+  --text-accent:    #0891b2;
+
+  /* Metric colors */
+  --c-accent:        #0891b2;
+  --c-relevance:     #0891b2;
+  --c-hallucination: #2563eb;
+  --c-latency:       #16a34a;
+  --c-toxicity:      #7c3aed;
+
+  /* Radius */
+  --r-sm:  5px;
+  --r:     8px;
+  --r-lg:  12px;
+  --r-xl:  16px;
+
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  --shadow-card: 0 1px 8px rgba(15,23,42,.08), 0 0 0 1px rgba(148,163,184,.12);
+  --shadow-glow: 0 2px 16px rgba(8,145,178,.10);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--bg-hover); }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+button { cursor: pointer; font-family: var(--font-body); }
+input, textarea, select { font-family: var(--font-body); }
+
+.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0; }
+
+/* ── Model identity colors ── */
+:root {
+  --m0: #0891b2;  /* LLaMA  — cyan  */
+  --m1: #7c3aed;  /* DeepSeek — violet */
+  --m2: #059669;  /* Gemini  — emerald */
+  --m3: #d97706;  /* model 4 — amber */
+  --m4: #db2777;  /* model 5 — pink */
+
+  --m0-soft: #ecfeff;
+  --m1-soft: #f5f3ff;
+  --m2-soft: #ecfdf5;
+  --m3-soft: #fffbeb;
+  --m4-soft: #fdf2f8;
+
+  --m0-border: #a5f3fc;
+  --m1-border: #ddd6fe;
+  --m2-border: #a7f3d0;
+  --m3-border: #fde68a;
+  --m4-border: #fbcfe8;
+
+  /* Metric accent colors */
+  --metric-hallucination: #dc2626;
+  --metric-relevance:     #0891b2;
+  --metric-latency:       #16a34a;
+  --metric-toxicity:      #7c3aed;
+  --metric-overall:       #d97706;
+}

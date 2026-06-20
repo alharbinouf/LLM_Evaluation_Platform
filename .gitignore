@@ -1,0 +1,30 @@
+# ── Environment — NEVER commit real API keys ──────────────────────────────────
+.env
+.env.local
+02_src/dashboard/backend/.env
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+.venv/
+venv/
+
+# ── Database — contains real evaluation results ───────────────────────────────
+*.db
+02_src/dashboard/backend/eval_platform.db
+
+# ── Node.js ───────────────────────────────────────────────────────────────────
+node_modules/
+02_src/dashboard/node_modules/
+dist/
+02_src/dashboard/dist/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db

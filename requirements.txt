@@ -1,0 +1,21 @@
+# ── EVAI | برهان — Project Dependencies ───────────────────────────────────────
+
+# Backend (FastAPI)
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+pandas>=2.0.0
+openai>=1.30.0
+pydantic>=2.0.0
+requests>=2.31.0
+
+# Inference APIs
+groq>=0.4.0
+google-generativeai>=0.5.0
+
+# Metrics
+transformers==4.44.0      # toxic-bert (requires PyTorch 2.3)
+torch>=2.3.0              # install via: conda install pytorch -c pytorch
+
+# Frontend (Node.js — install separately)
+# npm install   (inside 02_src/dashboard/)

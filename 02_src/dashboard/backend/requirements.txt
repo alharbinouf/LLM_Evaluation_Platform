@@ -1,0 +1,12 @@
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+pandas>=2.0.0
+openai>=1.30.0
+pydantic>=2.0.0
+requests>=2.31.0
+# Optional — install if you want Gemini support:
+# google-generativeai>=0.5.0
+# Optional — install if you want local toxicity scoring:
+# transformers>=4.40.0
+# torch>=2.0.0
