@@ -28,3 +28,4 @@ dist/
 # ── macOS ─────────────────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
+02_src/dashboard/backend/inference_Step2.ipynb
