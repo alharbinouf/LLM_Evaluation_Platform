@@ -12,10 +12,10 @@ A full-stack platform for evaluating Large Language Models across four metrics:
 ```
 EVAI_Project/
 ├── 01_data/                    # Datasets
-│   ├── sample_dataset.jsonl    # 10-sample example
+│   ├── Dataset.jsonl    
 │   └── README.md
 ├── 02_src/                     # Code and notebooks
-│   ├── notebooks/              # Jupyter evaluation notebooks
+│   ├── notebooks/              #evaluation notebooks
 │   │   ├── 01_Data_Loading.ipynb
 │   │   ├── 02_Model_Inference.ipynb
 │   │   ├── 03_Metrics_Calculation.ipynb
@@ -92,13 +92,8 @@ cp 02_src/dashboard/backend/.env
 # Edit .env and add your real API keys
 ```
 
-### Step 4 — Install frontend dependencies
-```bash
-cd 02_src/dashboard
-npm install
-```
 
-### Step 5 — Run (two terminals)
+### Step 4 — Run (two terminals)
 
 **Terminal 1 — Backend:**
 ```bash
@@ -109,13 +104,11 @@ python -m uvicorn main:app --port 8000 --reload
 **Terminal 2 — Frontend:**
 ```bash
 cd 02_src/dashboard
+npm install
 npm run dev
 ```
 
-### Step 6 — Open the dashboard
-```
-http://localhost:3000
-```
+
 
 ---
 
